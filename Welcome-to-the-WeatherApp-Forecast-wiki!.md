@@ -4,6 +4,7 @@
 
 # ☁️ Installation
 `git clone https://github.com/ema1argentina/WeatherApp-Forecast`
+
 `cd react-weather-app`
 `npm i`
 `npm start`
